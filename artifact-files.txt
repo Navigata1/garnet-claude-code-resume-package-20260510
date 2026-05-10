@@ -1,0 +1,12 @@
+.claude/agents/garnet-memory-core-implementer.md
+.claude/agents/garnet-readiness-reviewer.md
+.claude/loop.md
+CLAUDE.md
+F_Project_Management/GARNET_AGENT_HANDOFF_2026_05_09.md
+F_Project_Management/GARNET_CLAUDE_CODE_RESUME_PACKAGE_2026_05_10.md
+F_Project_Management/GARNET_LANGUAGE_COMPLETION_IMPLEMENTATION_PLAN.md
+F_Project_Management/GARNET_VERTICAL_SLICE_TOOLING_GUIDE.md
+GARNET_CLAUDE_CODE_RESUME_PACKAGE_2026_05_10.md
+GARNET_NEXT_AGENT_PROMPT_2026_05_09.md
+README.md
+artifact-files.txt
